@@ -330,11 +330,3 @@ By systematically analyzing reference images, identifying important visual eleme
 Thus, prompt engineering serves as an effective technique for controlling AI-generated images and transforming creative ideas into meaningful visual outputs.
 
 ---
-
-
-## REFERENCES
-
-- OpenAI – https://openai.com/
-- Google Gemini – https://gemini.google.com/
-- Stable Diffusion – https://stability.ai/
-- Midjourney – https://www.midjourney.com/
